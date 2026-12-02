@@ -1,0 +1,13 @@
+# Dependencies for ML_Project_HateSpeechDetection.ipynb
+# Install with: pip install -r requirements.txt
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter

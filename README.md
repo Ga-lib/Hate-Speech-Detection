@@ -49,3 +49,16 @@ Visualize Training & Validation Progress:
 | XLM-RoBERTa (fine-tuned, class-weighted loss) | **89.33%** | **89.41%** |
 
 Evaluated on the held-out evaluation split; see the final cells of `ML_Project_HateSpeechDetection.ipynb`.
+
+
+## ▶️ Run it yourself
+
+```bash
+git clone https://github.com/Ga-lib/Hate-Speech-Detection.git
+cd Hate-Speech-Detection
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scriptsctivate
+pip install -r requirements.txt
+jupyter notebook ML_Project_HateSpeechDetection.ipynb
+```
+
+The notebook was written in Google Colab: cells that mount Google Drive (`from google.colab import drive`) can be skipped locally, and the dataset path in the loading cell should point to your local copy. Training is much faster on a GPU, for example a free Google Colab runtime.
