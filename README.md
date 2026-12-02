@@ -42,4 +42,10 @@ Visualize Training & Validation Progress:
 
 <img width="1189" height="490" alt="image" src="https://github.com/user-attachments/assets/f6ece498-e167-48ae-b056-696ea6bbd771" />
 
+## 📊 Results (from the notebook)
 
+| Model | Accuracy | F1-score |
+|---|---|---|
+| XLM-RoBERTa (fine-tuned, class-weighted loss) | **89.33%** | **89.41%** |
+
+Evaluated on the held-out evaluation split; see the final cells of `ML_Project_HateSpeechDetection.ipynb`.
